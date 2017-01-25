@@ -1,1 +1,1 @@
-Welcome to the MinVakt wiki!
+Dette prosjektet gjennomføres av 8 studenter som går andre året på dataingeniørlinja på NTNU i Trondheim. For å få godkjent faget _Systemutvikling 2 med web-applikasjoner_
