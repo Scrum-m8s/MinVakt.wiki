@@ -1,0 +1,1 @@
+Beskriv kort hvordan sikkerheten i løsningen er ivaretatt.
