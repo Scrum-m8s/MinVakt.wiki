@@ -50,4 +50,4 @@
   - Nei (begge)
 - Fant du noen brukskvalitetsfeil?
   - Ikke direkte feil, men det burde kanskje være flere muligheter å redigere en ansatt på. Kanskje en knapp eller noe på hver eneste ansatt. Men ikke noe spesielt jeg la merke til. (bruker 1)
-  - Ikke på den oppgaven jeg gjorde nå, nei. 
+  - Ikke på den oppgaven jeg gjorde nå, nei. (bruker 2)
