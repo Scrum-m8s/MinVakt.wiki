@@ -1,4 +1,6 @@
 ### MinVakt Wiki
+  - [Main](https://github.com/Scrum-m8s/MinVakt/wiki)
+
 - **Brukertester:**
   - [Domenemodell](https://github.com/Scrum-m8s/MinVakt/wiki/Domenemodell)
   - [User stories](https://github.com/Scrum-m8s/MinVakt/wiki/User-stories)
