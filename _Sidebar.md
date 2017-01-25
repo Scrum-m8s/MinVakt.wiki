@@ -2,7 +2,7 @@
 - **Home**
   - [Om prosjektet](https://github.com/Scrum-m8s/MinVakt/wiki)
 
-- **Brukertester:**
+- **Krav:**
   - [Domenemodell](https://github.com/Scrum-m8s/MinVakt/wiki/Domenemodell)
   - [User stories](https://github.com/Scrum-m8s/MinVakt/wiki/User-stories)
 
