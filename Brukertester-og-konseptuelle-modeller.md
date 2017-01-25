@@ -29,17 +29,27 @@
 
 **Hvilke spørsmål skal vi stille brukeren før og etter testen?**
 - Før testen:
- - asdasd
-  - sda
+  - Demografiske spørsmål
+    - Kjønn
+    - Alder
+    - Bosted (by)
+    - Utdanning/yrke
+  - Har brukeren brukt lignende nettsteder/systemer før?
+  - Hva forventer brukeren av systemet?
 
-- Før testen:  o Demografiske spørsmål  Kjønn  Alder  Bosted (by)  Utdanning/yrke o Har brukeren brukt nettstedet før? o Har brukeren brukt lignende nettsteder/systemer før? o Hva forventer brukeren av systemet? - Etter testen: o Hvordan var helhetsinntrykket av nettstedet?  o Var layouten behagelig?  o Var det enkelt å navigere og å få overblikk?  o Fant de det de lette etter?  o Hvordan gikk de fram? o Var det noen forstyrrende elementer på nettsiden?  
-3 
-©2016 Smartere Hus AS 
-o Var det noe som hindret navigeringen?  o Fant de noen brukskvalitetsfeil? o Er det noe de ønsker skulle være annerledes? 
- 
-Hvem er med i testteamet? 
-- Kristoffer Aas - Håkon Rosseland Paulsen - Even Dalen - Magnus Falkenberg Nordvik 
-Hvordan skal vi formidle funnene vi fikk i testen? 
-- Svarene fra brukerne som gjennomfører testen blir notert ned av testteamet og det testteamet finner ut av blir skrevet i en sluttrapport.  
-Når skal vi møtes for å definere videre aksjonspunkter på bakgrunn av resultater fra testen? 
-- Ved neste øvingsgodkjenning. 
+- Etter testen:
+  - Hvordan var helhetsinntrykket av nettstedet/systemet?
+  - Var layouten behagelig?
+  - Var det enkelt å navigere og å få overblikk?
+  - Fant du det du lette etter?
+  - Hvordan gikk du fram?
+  - Var det noen forstyrrende elementer på nettsiden?
+  - Var det noe som hindret navigeringen?
+  - Fant du noen brukskvalitetsfeil?
+  - Er det noe du ønsker som skulle vært annerledes?
+
+**Hvem er med i testteamet?**
+ - sadsdasd
+
+**Hvordan skal vi formidle funnene vi fikk i testen?**
+- Svarene fra brukerne som gjennomfører testen blir notert ned og evaluert av testteamet. Hvis vi kan utføre endringer som vi fant ut at var ønskelig, vil vi gjøre det.
