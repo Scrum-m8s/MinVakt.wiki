@@ -1,4 +1,4 @@
-## Testplan 
+[Testplan](#Testplan)## Testplan 
 **Hva er formålet med brukertesten?**
 - Finne ut hvordan brukeren navigerer seg fra login siden og til en oversikt over ansatte. Her skal vi se om brukeren klarer å opprette en ny bruker og oppdatere den etterpå. 
 
