@@ -49,7 +49,8 @@
   - Er det noe du ønsker som skulle vært annerledes?
 
 **Hvem er med i testteamet?**
- - sadsdasd
+ - Håkon Paulsen
+ - Magnus Falkenberg Nordvik
 
 **Hvordan skal vi formidle funnene vi fikk i testen?**
 - Svarene fra brukerne som gjennomfører testen blir notert ned og evaluert av testteamet. Hvis vi kan utføre endringer som vi fant ut at var ønskelig, vil vi gjøre det.
