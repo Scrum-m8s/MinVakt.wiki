@@ -1,4 +1,4 @@
-User story 1 - ferdig HTML (EFN)
+# User story 1
 Som administrator ønsker jeg å opprette brukerkontoer slik at jeg kan gi nye brukere tilgang til systemet.
 
 Scenario: Opprette brukerkonto, gitt at jeg er administrator.
