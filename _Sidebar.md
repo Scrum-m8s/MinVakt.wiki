@@ -1,5 +1,5 @@
 ### MinVakt Wiki
-- **Main**
+- **Home**
   - [Om prosjektet](https://github.com/Scrum-m8s/MinVakt/wiki)
 
 - **Brukertester:**
