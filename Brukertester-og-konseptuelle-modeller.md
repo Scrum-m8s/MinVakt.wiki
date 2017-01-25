@@ -8,13 +8,13 @@
 **Hva slags system skal vi teste?**
 - Et nytt, digitalt vaktlistesystem i helsetjenesten. Her skal det være mulig å gjøre endringer med ansatte og enkelt registrere hvor mye de ansatte jobber. 
 
-**Hva slags personer skal være testbrukere? **
+**Hva slags personer skal være testbrukere?**
 - Studenter ved NTNU Dataingeinør.
 
-**Hvor skal testen foregå? **
+**Hvor skal testen foregå?**
 - Teknologibygget på Kalvskinnet
 
-**Hva slags testutstyr skal brukeren benytte? **
+**Hva slags testutstyr skal brukeren benytte?**
 - Laptop med nødvendig programvare. 
 
 **Hvilke oppgaver skal brukeren få?**
