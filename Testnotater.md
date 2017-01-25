@@ -6,7 +6,7 @@
     - Mann (bruker 2)
   - Alder
     - 19 (bruker 1)
-    - 20 (bruker 1)
+    - 20 (bruker 2)
   - Bosted (by)
     - Trondheim (begge)
   - Utdanning/yrke
