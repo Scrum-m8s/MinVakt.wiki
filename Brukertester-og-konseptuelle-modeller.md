@@ -4,11 +4,14 @@
 
 **Hvilken funksjonalitet skal testes?**
 - Navigeringen på siden. Forstår brukeren hvordan den skal navigere seg fra login-siden til oversikten over ansatte for så å gjøre endringer med dem.
+
 **Hva slags system skal vi teste? **
 -Et nytt, digitalt vaktlistesystem i helsetjenesten. Her skal det være mulig å gjøre endringer med ansatte og enkelt registrere hvor mye de ansatte jobber. 
+
 **Hva slags personer skal være testbrukere? **
 _ - Studenter ved NTNU Dataingeinør. _
 Hvor skal testen foregå? 
+
 _ - Gunnerudsgate på Kalvskinnet, IIE. _
 Hva slags testutstyr skal brukeren benytte? 
 - Laptop med nødvendig programvare. 
