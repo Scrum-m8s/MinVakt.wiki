@@ -19,8 +19,8 @@
 
 **Hvilke oppgaver skal brukeren få?**
 - Logge inn med gitt brukernavn og passord. 
-- Navigere seg til en vaktliste over ansatte.
-- Opprette en ny ansatt i vaktlisten
+- Navigere seg til en oversikt over ansatte.
+- Opprette en ny ansatt i listen
 - Oppdatere den nye ansatte
 - Slette den nye ansatte
 
