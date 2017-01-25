@@ -24,9 +24,14 @@
 - Oppdatere den nye ansatte
 - Slette den nye ansatte
 
-Hvilken timeplan skal vi følge? 
-- Vi regner med at testen vil ta mellom 15-20 minutter på hver bruker. De skal testes individuelt, og vi skal gjennomføre 3 tester. 
-Hvilke spørsmål skal vi stille brukeren før og etter testen? 
+**Hvilken timeplan skal vi følge?**
+- Vi regner med at testen vil ta omtrent 10-15 minutter på hver bruker. De skal testes individuelt, og vi skal gjennomføre 2 tester.
+
+**Hvilke spørsmål skal vi stille brukeren før og etter testen?**
+- Før testen:
+ - asdasd
+  - sda
+
 - Før testen:  o Demografiske spørsmål  Kjønn  Alder  Bosted (by)  Utdanning/yrke o Har brukeren brukt nettstedet før? o Har brukeren brukt lignende nettsteder/systemer før? o Hva forventer brukeren av systemet? - Etter testen: o Hvordan var helhetsinntrykket av nettstedet?  o Var layouten behagelig?  o Var det enkelt å navigere og å få overblikk?  o Fant de det de lette etter?  o Hvordan gikk de fram? o Var det noen forstyrrende elementer på nettsiden?  
 3 
 ©2016 Smartere Hus AS 
