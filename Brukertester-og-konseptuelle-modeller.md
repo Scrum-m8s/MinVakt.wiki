@@ -9,14 +9,21 @@
 - Et nytt, digitalt vaktlistesystem i helsetjenesten. Her skal det være mulig å gjøre endringer med ansatte og enkelt registrere hvor mye de ansatte jobber. 
 
 **Hva slags personer skal være testbrukere? **
-_ - Studenter ved NTNU Dataingeinør. _
-Hvor skal testen foregå? 
+- Studenter ved NTNU Dataingeinør.
 
-_ - Gunnerudsgate på Kalvskinnet, IIE. _
-Hva slags testutstyr skal brukeren benytte? 
+**Hvor skal testen foregå? **
+- Teknologibygget på Kalvskinnet
+
+**Hva slags testutstyr skal brukeren benytte? **
 - Laptop med nødvendig programvare. 
-Hvilke oppgaver skal brukeren få? 
-- Gå inn på baderommet - Endre temperaturen til maks på baderommet 
+
+**Hvilke oppgaver skal brukeren få?**
+- Logge inn med gitt brukernavn og passord. 
+- Navigere seg til en vaktliste over ansatte.
+- Opprette en ny ansatt i vaktlisten
+- Oppdatere den nye ansatte
+- Slette den nye ansatte
+
 Hvilken timeplan skal vi følge? 
 - Vi regner med at testen vil ta mellom 15-20 minutter på hver bruker. De skal testes individuelt, og vi skal gjennomføre 3 tester. 
 Hvilke spørsmål skal vi stille brukeren før og etter testen? 
