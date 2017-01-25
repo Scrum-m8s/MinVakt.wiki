@@ -49,7 +49,7 @@
   - Er det noe du ønsker som skulle vært annerledes?
 
 **Hvem er med i testteamet?**
- - Håkon Paulsen
+ - Håkon Rosseland Paulsen
  - Magnus Falkenberg Nordvik
 
 **Hvordan skal vi formidle funnene vi fikk i testen?**
