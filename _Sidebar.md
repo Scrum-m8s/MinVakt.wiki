@@ -1,4 +1,4 @@
-### MinVakt Wiki © 
+### MinVakt Wiki
 - **Home**
   - [Om prosjektet](https://github.com/Scrum-m8s/MinVakt/wiki)
 
