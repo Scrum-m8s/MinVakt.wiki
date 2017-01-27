@@ -5,7 +5,10 @@ kildekode, pakker og hvordan disse er organisert
 TODO
 
 ## Rammeverk
-TODO
+- Maven
+- JAX-RS (Jersey) for REST-API
+- Angular JS (delvis)
+- JQuery
 
 ## Struktur
-TODO
+Den ordinære javakoden vår ligger i **src/main/java/org.team8.webapp** 
