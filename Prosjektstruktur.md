@@ -1,5 +1,4 @@
-Beskriv hvilke biblioteker og rammeverk dere bruker og vis fil- og katalogstrukturen for prosjektet;
-kildekode, pakker og hvordan disse er organisert
+I dette dokumentet kommer det en oversikt over hvilke biblioteker og rammeverk som er blitt brukt. Til slutt en oversikt over strukturen i prosjektet.
 
 ## Biblioteker
 * java.util.*
