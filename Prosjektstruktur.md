@@ -2,7 +2,17 @@ Beskriv hvilke biblioteker og rammeverk dere bruker og vis fil- og katalogstrukt
 kildekode, pakker og hvordan disse er organisert
 
 ## Biblioteker
-TODO
+* java.util.*
+* java.sql.*
+* jersey
+* junit
+* mockito
+* mysql-connector
+* javax.mail
+* jquery
+* jquery ui
+* glassfish/tomcat
+* jax-rs
 
 ## Rammeverk
 - Maven
@@ -18,7 +28,7 @@ Den ordinære javakoden vår ligger i mappen **src/main/java/org.team8.webapp**.
 - Diverse dataklasser ligger under: **src/main/java/org.team8.webapp/**
 - Hjelpeklasser: **src/main/java/org.team8.webapp/util**
 
-Klassene som tester metoder opp mot databasen ligger under **src/test/java**
+Klassene som tester metoder opp mot databasen ligger under **src/test/java**.
 
 Frontend delen av prosjektet ligger under **src/main/java/webapp**:
 - HTML: **src/main/java/webapp/partials**
