@@ -1,4 +1,3 @@
-Lag en arkitekturskisse som beskriver de viktigste komponentene i systemet; klienter, servertjenester,
-datakilder og kommunikasjonen mellom disse. Vis også eventuell lagdelt arkitektur for
-større komponenter.
-En kort tekstlig beskrivelse bør være med for hver figur.
+Her ser vi en oversikt over hvordan de forskjellige komponentene i vårt prosjekt kommuniserer med databasen. 
+
+![Arkitektur](https://i.gyazo.com/4ccfc848637365d59580fb9b26198ac6.png)
