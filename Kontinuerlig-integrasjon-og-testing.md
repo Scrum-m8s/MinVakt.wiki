@@ -19,8 +19,7 @@ jdk:
   - oraclejdk8
 
 after_success:
-  - bash <(curl -s https://codecov.io/bash) -t 43e0f509-90c7-4c33-a573-a0c76f197b50
-`
+  - bash <(curl -s https://codecov.io/bash) -t 43e0f509-90c7-4c33-a573-a0c76f197b50`
 
 
 ![](https://s30.postimg.org/ibnj1ql29/Capture.png)
