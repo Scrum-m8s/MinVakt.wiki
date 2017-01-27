@@ -1,5 +1,6 @@
 ### MinVakt Wiki
-- **Home**  - [Om prosjektet](https://github.com/Scrum-m8s/MinVakt/wiki)
+- **Home**
+  - [Om prosjektet](https://github.com/Scrum-m8s/MinVakt/wiki)
 
 - **Krav:**
   - [Domenemodell](https://github.com/Scrum-m8s/MinVakt/wiki/Domenemodell)
