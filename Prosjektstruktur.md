@@ -17,7 +17,7 @@ Den ordinære javakoden vår ligger i mappen **src/main/java/org.team8.webapp**.
 - Innlogging: **src/main/java/org.team8.webapp/LoginManagement**
 - Diverse dataklasser ligger under: **src/main/java/org.team8.webapp/**
 - Hjelpeklasser: **src/main/java/org.team8.webapp/util**
-Klassene som tester metoder opp mot databasen ligger under **src/test/java**
+<br>Klassene som tester metoder opp mot databasen ligger under **src/test/java**
 
 Frontend delen av prosjektet ligger under **src/main/java/webapp**:
 - HTML: **src/main/java/webapp/partials**
