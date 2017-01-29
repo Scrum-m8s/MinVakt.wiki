@@ -1,1 +1,1 @@
-[Javadoc](https://scrum-m8s.github.io/MinVakt/)
+[Link til generert javadoc](https://scrum-m8s.github.io/MinVakt/)
