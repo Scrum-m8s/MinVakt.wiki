@@ -35,7 +35,7 @@ Sier bare at vi ikke vil ha melding på epost hver gang den kjører, og det blir
 
     jdk:
      - oraclejdk8
-Er vilken versjon av java vi bruker
+Er hvilken versjon av java vi bruker
 #
 
     after_success:
