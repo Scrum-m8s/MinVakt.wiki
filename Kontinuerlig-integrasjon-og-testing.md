@@ -83,4 +83,4 @@ så denne deknings grafen er veldig villedende.
 ### Testing
 Testene våre er generelt rettet mot database-spørringer, der alle java-metoder som benytter seg av en tilkobling mot databasen blir testet. Vi har prøvd å få testet alle mulig aspekter av metodene ved å teste både selve metoden og håndteringen av feil med å sette inn ulovlig data for at catchen skulle slå inn. Gjennom prosjektet har vi vært veldig bevisst på å få god testdekning av prosjektet i sin helhet. På grunn av dette har det alltid vært lett å se om nye metoder lagt inn fungerer, og slik har master-branchen holdt seg stabil.
 
-For å kjøre testene kan man enten dra på Travis(se linkene over) eller klone ned prosjektet og kjøre de direkte gjennom en IDE. Testene ligger i **/src/test/java/TestJUnitDB.java**.
+For å kjøre testene kan man enten dra på Travis(se linkene over) eller klone ned prosjektet og kjøre de direkte gjennom en IDE. Testene ligger i [/src/test/java/TestJUnitDB.java](https://github.com/Scrum-m8s/MinVakt/blob/master/src/test/java/TestJUnitDB.java).
