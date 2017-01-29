@@ -1,8 +1,13 @@
 ## Installasjonsguide for MinVakt
 
-1. Klone github
-2. Åpne MinVakt i IDE og lag maven project av pom.xml-fil
-3. Lag Tomcat-server og sett "-Djava.security.auth.login.config=={Din sti til prosjekt}\jaas.config" i VM options.
-4. Bygg MinVakt-artifakt og legg det til i serveren.
-5. Pass på at alle bibliotekfilene ligger i artifakten.
-6. Kjør server og logg inn med ditt brukernavn og passord.
+1. Last ned eller klon prosjektet
+2. Åpne det prosjektet i en valgfri IDE
+2. Høyreklikk pom.xml -> Add as Maven Project
+3. Sett opp lokal Tomcat Server
+4. Legg til **"-Djava.security.auth.login.config==*STI_TIL_PROSJEKTET*\jaas.config"** i VM options i konfigurasjonen til serveren
+4. Sjekk at MinVakt-artifakten har alle library filene i seg:
+  - **IntelliJ**: File -> Project structure -> Artifacts -> minvakt:war exploded -> WEB-INF -> lib -> add library files
+  - Legg til alle library filene i lib mappen og apply/ok
+5. Kjør serveren og logg inn:
+  - Brukernavn: **admin**
+  - Passord: **12345678**
