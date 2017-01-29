@@ -72,7 +72,7 @@ er at vi sender en dekning-rapport til CodeCov, `-t 43e0f509-90c7-4c33-a573-a0c7
 
 
 ### CodeCov
-CodeCov får våre dekning-rapporter fra Travis CI som kjører alle testene. På slutten av prosjektet hadde vi en dekning på [62.54%](https://codecov.io/gh/Scrum-m8s/MinVakt/commit/c306d465d3e0c2f83b893f876e6ec9d3bafdc9cf)
+CodeCov får våre dekning-rapporter fra Travis CI som kjører alle testene. På slutten av prosjektet hadde vi en dekning på [62.54%](https://codecov.io/gh/Scrum-m8s/MinVakt/tree/c306d465d3e0c2f83b893f876e6ec9d3bafdc9cf)
 så denne deknings grafen er veldig villedende.
 
 [![](https://s23.postimg.org/ry9arcdej/coverage_chart.png)](https://codecov.io/gh/Scrum-m8s/MinVakt)
